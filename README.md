@@ -11,12 +11,12 @@ Skills: Python / React / DevOps
 From december 2024 to june 2025 developed [@StreamYam](https://github.com/streamyam)
 
 <a>
-  <img align="center" src="https://github-readme-stats-seven-eta-40.vercel.app/api/pin/?username=streamyam&repo=backend&show_owner=true&theme=github_dark_dimmed" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=streamyam&repo=backend&show_owner=true&theme=github_dark_dimmed" />
 </a>
 <a>
-  <img align="center" src="https://github-readme-stats-seven-eta-40.vercel.app/api/pin/?username=streamyam&repo=frontend&show_owner=true&theme=github_dark_dimmed" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=streamyam&repo=frontend&show_owner=true&theme=github_dark_dimmed" />
 </a>
 
 Wakatime stats for github kids
 
-![](https://github-readme-stats-seven-eta-40.vercel.app/api/wakatime?username=baechka&api_domain=waka.artembay.ru&theme=github_dark_dimmed&custom_title=Stats+%28All+Time%29&display_format=percent&langs_count=10&hide=unknown)
+![](https://github-stats-extended.vercel.app/api/wakatime?username=baechka&api_domain=waka.baechka.me&theme=github_dark_dimmed&custom_title=Stats+%28All+Time%29&display_format=percent&langs_count=10&hide=unknown)
